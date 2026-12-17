@@ -40,7 +40,7 @@
   cursor: grab;
 }
 .fw-sticky:active { cursor: grabbing; }
-.fw-sticky--selected { outline: 2px solid #3b82f6; outline-offset: 2px; }
+.fw-sticky--selected { outline: 2px solid var(--fancy-p-info-500,#3b82f6); outline-offset: 2px; }
 .fw-sticky__text {
   width: 100%;
   height: 100%;
@@ -76,7 +76,7 @@
   touch-action: none;
 }
 .fw-sticky__resize:focus-visible {
-  outline: 2px solid #2563eb;
+  outline: 2px solid var(--fancy-p-info-600,#2563eb);
   outline-offset: 1px;
 }
 
@@ -90,6 +90,6 @@
   padding: 8px;
   font-family: ui-sans-serif, system-ui, sans-serif;
   font-size: 14px;
-  color: #1f2937;
+  color: var(--fancy-text,#1f2937);
 }
-.fw-shape--selected { filter: drop-shadow(0 0 0 2px #3b82f6); }
+.fw-shape--selected { filter: drop-shadow(0 0 0 2px var(--fancy-p-info-500,#3b82f6)); }
