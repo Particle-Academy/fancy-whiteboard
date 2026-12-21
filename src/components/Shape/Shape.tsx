@@ -1,5 +1,6 @@
 import { type CSSProperties, useState } from "react";
 import type { ShapeItem } from "../../types";
+import { DEFAULT_SHAPE_STROKE } from "../../board.colors";
 
 export type ShapeProps = {
   item: ShapeItem;
@@ -12,7 +13,7 @@ export type ShapeProps = {
 };
 
 const DEFAULT_FILL = "rgba(248, 250, 252, 0.85)";
-const DEFAULT_STROKE = "#334155";
+const DEFAULT_STROKE = DEFAULT_SHAPE_STROKE;
 const DEFAULT_STROKE_W = 2;
 
 /**
@@ -101,8 +102,8 @@ export function Shape({
           dominantBaseline="middle"
           fontFamily="ui-sans-serif, system-ui, sans-serif"
           fontSize={14}
-          fill="#1f2937"
-          style={{ pointerEvents: "none" }}
+          // Chrome, not content (no field sets it): follows the theme like .fw-shape.
+          style={{ pointerEvents: "none", fill: "var(--fancy-text, #1f2937)" }}
         >
           {item.text}
         </text>

@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react";
 import type { Point } from "../../types";
+import { DEFAULT_CONNECTOR_COLOR } from "../../board.colors";
 
 export type ConnectorProps = {
   from: Point;
@@ -18,7 +19,7 @@ export type ConnectorProps = {
 export function Connector({
   from,
   to,
-  color = "#64748b",
+  color = DEFAULT_CONNECTOR_COLOR,
   width = 2,
   dashed = false,
   className,

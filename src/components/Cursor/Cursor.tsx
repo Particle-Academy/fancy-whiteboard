@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react";
 import type { RemoteCursor } from "../../types";
+import { DEFAULT_CURSOR_COLOR } from "../../board.colors";
 
 export type CursorProps = {
   cursor: RemoteCursor;
@@ -9,7 +10,7 @@ export type CursorProps = {
 
 /** Cursor — single remote-user pointer + name tag. */
 export function Cursor({ cursor, className, style }: CursorProps) {
-  const color = cursor.color ?? "#3b82f6";
+  const color = cursor.color ?? DEFAULT_CURSOR_COLOR;
   return (
     <div
       className={["fw-cursor", className ?? ""].filter(Boolean).join(" ")}

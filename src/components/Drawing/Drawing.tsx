@@ -1,5 +1,6 @@
 import { type CSSProperties, useCallback, useEffect, useRef, useState } from "react";
 import type { Point, Stroke } from "../../types";
+import { DEFAULT_INK } from "../../board.colors";
 
 export type DrawingProps = {
   strokes: Stroke[];
@@ -32,7 +33,7 @@ export function Drawing({
   onStrokeStart,
   onStrokePoint,
   onStrokeEnd,
-  color = "#111827",
+  color = DEFAULT_INK,
   size = 2,
   width,
   height,
@@ -131,7 +132,7 @@ export function Drawing({
           key={s.id}
           d={toPath(s.points)}
           fill="none"
-          stroke={s.color ?? "#111827"}
+          stroke={s.color ?? DEFAULT_INK}
           strokeWidth={s.size ?? 2}
           strokeLinecap="round"
           strokeLinejoin="round"

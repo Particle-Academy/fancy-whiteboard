@@ -31,6 +31,7 @@ upgrading.
 - Rebranded the display name to Fancy Dev Kit (README and package description). Package names, the npm scope, URLs and the `fancy-ui` MCP id are unchanged.
 - **Docs:** `AGENTS.md` added: the guide to using this package (install, its entries on the Fancy MCP catalog server, API essentials, traps), and it ships in the package. `CONTRIBUTING.md` added for the contributor notes, with `CLAUDE.md` as a symlink to it. The README points to the MCP server and to `AGENTS.md`. No code changed; nothing to do.
 - CI: re-pin org third-party allowlist to 2614224
+- **A shape's label follows the theme too.** Its text reads `--fancy-text`, falling back to the grey it painted, the same as `.fw-shape` in `styles.css`. **Board content does not, by design:** the default ink a new stroke stores, and the outline, connector and cursor colours used when an item sets none, are defaults for data fields, so a shared board looks the same to every collaborator. They now live in one module, `src/board.colors.ts`, with their values unchanged, and a user's own colour still wins. **Nothing to do:** with no token set, every colour is unchanged (pixel-identical in a headless before/after).
 
 ## 0.5.2 — 2026-11-13
 
